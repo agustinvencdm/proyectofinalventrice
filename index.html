@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Simulador de Cotización Web</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="js/carrito.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+    <div class="logo"> <a href="index.html"></a>CotiPag</div>
+    <div class="nav-links">
+    <a href="nosotros.html">Sobre nosotros</a>
+    <a href="contacto.html">Contactanos</a>
+    <a href=""></a>
+</div>
+
+    <div class="saludo-box">
+        <img src="img/avatar.png" class="avatar">
+        <span id="saludo"></span>
+    </div>
+</div>
+
+
+
+    <!-- HERO (pantalla principal con imagen) -->
+    <section class="hero">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+        <h1 class="hero-title">CotiPag</h1>
+        <p class="hero-sub">Simulador inteligente de presupuestos web</p>
+
+        <a href="#simulador" class="hero-btn">Comenzar simulación</a>
+    </div>
+</section>
+
+    <!-- SIMULADOR -->
+
+    <section class="simulador" id="simulador">
+
+        <h1>Simulador de Cotización Web</h1>
+
+        <div class="formulario">
+            <input type="text" class="ponernombre" id="nombreCliente" placeholder="Tu nombre">
+        </div>
+
+        <div id="servicios-container"></div>
+
+        <h2>Servicios seleccionados</h2>
+        <ul id="carrito"></ul>
+
+        <div class="resumen">
+            <h2>Total: $<span id="total">0</span></h2>
+            <button id="confirmar">Confirmar Presupuesto</button>
+            <button id="vaciar">Vaciar carrito</button>
+        </div>
+        
+
+    </section>
+
+    <!-- fOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <h2>CotiPag</h2>
+                <p>Desarrollo web moderno y soluciones digitales a medida.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Servicios</h3>
+                <p>Landing Pages</p>
+                <p>Web Empresarial</p>
+                <p>Ecommerce</p>
+                <p>Sistemas de login</p>
+                <p>Panel Administrador</p>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contacto</h3>
+                <p>Email: contacto@vitadev.com</p>
+                <p>Argentina</p>
+            </div>
+
+        </div>
+
+        <div class="footer-copy">
+            © 2026 Vitadev — Todos los derechos reservados
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+[{
+        "id": 1,
+        "nombre": "Landing Page",
+        "precio": 300,
+        "img": "img/diseno-web (1).png",
+        "color": "black",
+        "class": "card"
+    },
+    {
+        "id": 2,
+        "nombre": "Web empresarial",
+        "precio": 500,
+        "img": "img/digital-business (1).png",
+        "color": "black"
+    },
+    {
+        "id": 3,
+        "nombre": "Ecommerce",
+        "precio": 800,
+        "img": "img/mercado-global (1).png",
+        "color": "black"
+    },
+    {
+        "id": 4,
+        "nombre": "Sistema de Login",
+        "precio": 150,
+        "img": "img/sistema-de-seguridad (1).png",
+        "color":"black"
+    },
+    {
+        "id": 5,
+        "nombre": "Panel Administrador",
+        "precio": 250,
+        "img": "img/panel-de-administrador (1).png",
+        "color": "black"
+    }
+]
+
